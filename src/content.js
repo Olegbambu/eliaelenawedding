@@ -15,7 +15,7 @@ export const wedding = {
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2792.636723005382!2d12.012298500000002!3d45.5777435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4779336b67613c85%3A0xfc14c8d27ebaddd5!2sParco%20della%20Vittoria!5e0!3m2!1sit!2sit!4v1792751661659!5m2!1sit!2sit',
   },
   dressCode: 'Gli sposi chiedono gentilmente di vestirsi colorati.',
-  iban: 'IT16X0103036270000000717909',
+  iban: 'IT38L0366901600817886475343',
 }
 
 export const schedule = [
