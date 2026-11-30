@@ -1,6 +1,6 @@
 import { MapPin } from 'lucide-react'
 import DraftBadge from './DraftBadge'
-import { schedule, wedding } from '../content'
+import { schedule, scheduleNote, wedding } from '../content'
 
 function downloadCalendarEvent() {
   const ics = [
@@ -35,7 +35,8 @@ export default function Schedule() {
       </p>
 
       <div className="mt-12 grid gap-10 md:grid-cols-[1fr_1fr] md:gap-14">
-        <ol className="reveal">
+        <div className="reveal">
+        <ol>
           {schedule.map((item) => (
             <li
               key={item.time}
@@ -52,6 +53,8 @@ export default function Schedule() {
             </li>
           ))}
         </ol>
+        <p className="mt-6 text-sm italic text-ink-soft">{scheduleNote}</p>
+        </div>
 
         <div className="reveal panel overflow-hidden">
           <iframe

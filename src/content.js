@@ -18,6 +18,8 @@ export const wedding = {
   iban: 'IT38L0366901600817886475343',
 }
 
+export const scheduleNote = 'Ad eccezione dell’arrivo alle 15:30, gli orari sono indicativi.'
+
 export const schedule = [
   { time: '15:30', title: 'Cerimonia', note: 'Nel giardino del parco' },
   { time: '16:30', title: 'Aperitivo', note: 'Brindisi nel boschetto' },
