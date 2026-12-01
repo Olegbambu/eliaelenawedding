@@ -24,18 +24,25 @@ export default function Gifts() {
         farlo con un bonifico.
       </p>
       <div className="reveal mt-8 flex flex-col items-center gap-4">
-        <p className="iban-slip w-full px-4 py-4 text-lg font-bold tabular-nums select-all [text-wrap:balance] sm:w-auto sm:px-7">
-          <span className="sr-only">IBAN: </span>
-          {ibanGroups.map((group, index) => (
-            <Fragment key={index}>
-              {index > 0 && ' '}
-              <span className="whitespace-nowrap">{group}</span>
-            </Fragment>
-          ))}
-        </p>
+        <div className="flex w-full flex-col items-center gap-1">
+          <span className="text-sm font-bold uppercase tracking-widest text-ink-soft">Destinatario</span>
+          <p className="iban-slip w-full px-4 py-4 text-lg font-bold tabular-nums select-all [text-wrap:balance] sm:w-auto sm:px-7">
+            <span className="sr-only">IBAN: </span>
+            {ibanGroups.map((group, index) => (
+              <Fragment key={index}>
+                {index > 0 && ' '}
+                <span className="whitespace-nowrap">{group}</span>
+              </Fragment>
+            ))}
+          </p>
+        </div>
         <button type="button" onClick={copyIban} className="btn-star w-full sm:w-auto">
           {copied ? 'IBAN copiato' : 'Copia IBAN'}
         </button>
+        <p className="text-ink">
+          <span className="block text-sm font-bold uppercase tracking-widest text-ink-soft">Causale</span>
+          <span className="select-all text-lg font-bold">{wedding.transferReason}</span>
+        </p>
         <span role="status" aria-live="polite" className="sr-only">
           {copied ? 'IBAN copiato negli appunti' : ''}
         </span>

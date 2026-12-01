@@ -16,6 +16,7 @@ export const wedding = {
   },
   dressCode: 'Gli sposi chiedono gentilmente di vestirsi colorati.',
   iban: 'IT38L0366901600817886475343',
+  transferReason: 'Regalo di nozze Elia e Elena',
 }
 
 export const scheduleNote = 'Ad eccezione dell’arrivo alle 15:30, gli orari sono indicativi.'
