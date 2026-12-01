@@ -26,6 +26,8 @@ export default function Gifts() {
       <div className="reveal mt-8 flex flex-col items-center gap-4">
         <div className="flex w-full flex-col items-center gap-1">
           <span className="text-sm font-bold uppercase tracking-widest text-ink-soft">Destinatario</span>
+          <span className="mb-3 select-all text-lg font-bold text-ink">{wedding.recipient}</span>
+          <span className="text-sm font-bold uppercase tracking-widest text-ink-soft">IBAN</span>
           <p className="iban-slip w-full px-4 py-4 text-lg font-bold tabular-nums select-all [text-wrap:balance] sm:w-auto sm:px-7">
             <span className="sr-only">IBAN: </span>
             {ibanGroups.map((group, index) => (
