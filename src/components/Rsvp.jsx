@@ -207,7 +207,7 @@ export default function Rsvp() {
                 <div>
                   <span id="rsvp-guests-label" className="block font-bold text-ink">
                     Quante persone siete?{' '}
-                    <span className="font-normal text-ink-soft">(te compreso, anche bambini)</span>
+                    <span className="font-normal text-ink-soft">(te compreso)</span>
                   </span>
                   <div className="mt-3 flex items-center gap-4" role="group" aria-labelledby="rsvp-guests-label">
                     <button
